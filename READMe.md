@@ -17,6 +17,40 @@ cat > README.md << 'EOF'
 
 ---
 
+## 📸 Screenshots
+
+<div align="center">
+
+### 🔐 Login & Registro
+| Login | Registro |
+|:---:|:---:|
+| ![Login](assets/login.jpg) | ![Register](assets/register.jpg) |
+
+### 📊 Dashboard
+![Dashboard](assets/dashboard.jpg)
+
+### 💰 Transações
+![Transactions](assets/transactions.jpg)
+
+### 📈 Investimentos
+![Investments](assets/investments.jpg)
+
+### 🎯 Metas
+![Goals](assets/goals.jpg)
+
+### 📋 Relatórios
+![Reports](assets/reports.jpg)
+
+### 📁 Gerenciamento de Dados
+![Data Management](assets/data.jpg)
+
+### ⚙️ Configurações
+![Settings](assets/settings.jpg)
+
+</div>
+
+---
+
 ## 📋 Índice
 
 - [Visão Geral](#-visão-geral)
@@ -127,40 +161,6 @@ FinControl é uma plataforma SaaS completa para gestão financeira pessoal. Perm
 - 🇪🇸 Espanhol
 - Troca instantânea com reload
 - Persistência no localStorage
-
----
-
-## 📸 Screenshots
-
-<div align="center">
-
-### 🔐 Login & Registro
-| Login | Registro |
-|:---:|:---:|
-| ![Login](assets/login.jpg) | ![Register](assets/register.jpg) |
-
-### 📊 Dashboard
-![Dashboard](assets/dashboard.jpg)
-
-### 💰 Transações
-![Transactions](assets/transactions.jpg)
-
-### 📈 Investimentos
-![Investments](assets/investments.jpg)
-
-### 🎯 Metas
-![Goals](assets/goals.jpg)
-
-### 📋 Relatórios
-![Reports](assets/reports.jpg)
-
-### 📁 Gerenciamento de Dados
-![Data Management](assets/data.jpg)
-
-### ⚙️ Configurações
-![Settings](assets/settings.jpg)
-
-</div>
 
 ---
 
