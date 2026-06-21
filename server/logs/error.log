@@ -1,0 +1,70 @@
+2026-06-04 18:50:41:5041 [31merror[39m: [31mDatabase connection failed: password authentication failed for user "postgres"[39m
+2026-06-04 18:50:55:5055 [31merror[39m: [31mDatabase connection failed: password authentication failed for user "postgres"[39m
+2026-06-04 20:15:04:154 [31merror[39m: [31mDatabase connection failed: Entity metadata for User#transactions was not found. Check if you specified a correct entity object and if it's connected in the connection options.[39m
+2026-06-04 20:15:27:1527 [31merror[39m: [31mDatabase connection failed: Entity metadata for User#transactions was not found. Check if you specified a correct entity object and if it's connected in the connection options.[39m
+2026-06-04 21:10:07:107 [31merror[39m: [31mGraphQL Error: Unknown type "DateTime". Did you mean "DateTimeISO"?[39m
+2026-06-04 21:11:08:118 [31merror[39m: [31mGraphQL Error: Unknown type "DateTime". Did you mean "DateTimeISO"?[39m
+2026-06-04 21:13:09:139 [31merror[39m: [31mGraphQL Error: Unknown type "DateTime". Did you mean "DateTimeISO"?[39m
+2026-06-04 21:26:29:2629 [31merror[39m: [31mUnexpected error: request entity too large[39m
+2026-06-21 12:45:18:4518 [31merror[39m: [31mGraphQL Error: Not authenticated[39m
+2026-06-21 12:45:18:4518 [31merror[39m: [31mGraphQL Error: Not authenticated[39m
+2026-06-21 12:45:18:4518 [31merror[39m: [31mGraphQL Error: Not authenticated[39m
+2026-06-21 12:45:18:4518 [31merror[39m: [31mGraphQL Error: Not authenticated[39m
+2026-06-21 12:45:26:4526 [31merror[39m: [31mGraphQL Error: Not authenticated[39m
+2026-06-21 12:45:26:4526 [31merror[39m: [31mGraphQL Error: Not authenticated[39m
+2026-06-21 12:45:26:4526 [31merror[39m: [31mGraphQL Error: Not authenticated[39m
+2026-06-21 12:45:26:4526 [31merror[39m: [31mGraphQL Error: Not authenticated[39m
+2026-06-21 12:45:33:4533 [31merror[39m: [31mGraphQL Error: Not authenticated[39m
+2026-06-21 12:45:33:4533 [31merror[39m: [31mGraphQL Error: Not authenticated[39m
+2026-06-21 12:45:33:4533 [31merror[39m: [31mGraphQL Error: Not authenticated[39m
+2026-06-21 12:45:33:4533 [31merror[39m: [31mGraphQL Error: Not authenticated[39m
+2026-06-21 12:45:38:4538 [31merror[39m: [31mGraphQL Error: Not authenticated[39m
+2026-06-21 12:45:38:4538 [31merror[39m: [31mGraphQL Error: Not authenticated[39m
+2026-06-21 12:45:38:4538 [31merror[39m: [31mGraphQL Error: Not authenticated[39m
+2026-06-21 12:45:38:4538 [31merror[39m: [31mGraphQL Error: Not authenticated[39m
+2026-06-21 12:45:43:4543 [31merror[39m: [31mGraphQL Error: Not authenticated[39m
+2026-06-21 12:45:43:4543 [31merror[39m: [31mGraphQL Error: Not authenticated[39m
+2026-06-21 12:45:43:4543 [31merror[39m: [31mGraphQL Error: Not authenticated[39m
+2026-06-21 12:45:43:4543 [31merror[39m: [31mGraphQL Error: Not authenticated[39m
+2026-06-21 12:45:50:4550 [31merror[39m: [31mGraphQL Error: Not authenticated[39m
+2026-06-21 12:45:50:4550 [31merror[39m: [31mGraphQL Error: Not authenticated[39m
+2026-06-21 12:45:50:4550 [31merror[39m: [31mGraphQL Error: Not authenticated[39m
+2026-06-21 12:45:50:4550 [31merror[39m: [31mGraphQL Error: Not authenticated[39m
+2026-06-21 12:45:55:4555 [31merror[39m: [31mGraphQL Error: Not authenticated[39m
+2026-06-21 12:45:55:4555 [31merror[39m: [31mGraphQL Error: Not authenticated[39m
+2026-06-21 12:45:55:4555 [31merror[39m: [31mGraphQL Error: Not authenticated[39m
+2026-06-21 12:45:55:4555 [31merror[39m: [31mGraphQL Error: Not authenticated[39m
+2026-06-21 12:46:00:460 [31merror[39m: [31mGraphQL Error: Not authenticated[39m
+2026-06-21 12:46:00:460 [31merror[39m: [31mGraphQL Error: Not authenticated[39m
+2026-06-21 12:46:00:460 [31merror[39m: [31mGraphQL Error: Not authenticated[39m
+2026-06-21 12:46:00:460 [31merror[39m: [31mGraphQL Error: Not authenticated[39m
+2026-06-21 12:46:05:465 [31merror[39m: [31mGraphQL Error: Not authenticated[39m
+2026-06-21 12:46:05:465 [31merror[39m: [31mGraphQL Error: Not authenticated[39m
+2026-06-21 12:46:05:465 [31merror[39m: [31mGraphQL Error: Not authenticated[39m
+2026-06-21 12:46:05:465 [31merror[39m: [31mGraphQL Error: Not authenticated[39m
+2026-06-21 12:46:06:466 [31merror[39m: [31mGraphQL Error: Not authenticated[39m
+2026-06-21 12:46:06:466 [31merror[39m: [31mGraphQL Error: Not authenticated[39m
+2026-06-21 12:46:06:466 [31merror[39m: [31mGraphQL Error: Not authenticated[39m
+2026-06-21 12:46:07:467 [31merror[39m: [31mGraphQL Error: Not authenticated[39m
+2026-06-21 12:46:09:469 [31merror[39m: [31mGraphQL Error: Not authenticated[39m
+2026-06-21 12:46:10:4610 [31merror[39m: [31mGraphQL Error: Not authenticated[39m
+2026-06-21 12:46:10:4610 [31merror[39m: [31mGraphQL Error: Not authenticated[39m
+2026-06-21 12:46:11:4611 [31merror[39m: [31mGraphQL Error: Not authenticated[39m
+2026-06-21 12:46:11:4611 [31merror[39m: [31mGraphQL Error: Not authenticated[39m
+2026-06-21 12:46:11:4611 [31merror[39m: [31mGraphQL Error: Not authenticated[39m
+2026-06-21 12:46:13:4613 [31merror[39m: [31mGraphQL Error: Not authenticated[39m
+2026-06-21 12:46:13:4613 [31merror[39m: [31mGraphQL Error: Not authenticated[39m
+2026-06-21 12:46:13:4613 [31merror[39m: [31mGraphQL Error: Not authenticated[39m
+2026-06-21 12:46:17:4617 [31merror[39m: [31mGraphQL Error: Not authenticated[39m
+2026-06-21 12:46:21:4621 [31merror[39m: [31mGraphQL Error: Not authenticated[39m
+2026-06-21 12:46:21:4621 [31merror[39m: [31mGraphQL Error: Not authenticated[39m
+2026-06-21 12:46:21:4621 [31merror[39m: [31mGraphQL Error: Not authenticated[39m
+2026-06-21 12:46:21:4621 [31merror[39m: [31mGraphQL Error: Not authenticated[39m
+2026-06-21 12:46:26:4626 [31merror[39m: [31mGraphQL Error: Not authenticated[39m
+2026-06-21 12:46:26:4626 [31merror[39m: [31mGraphQL Error: Not authenticated[39m
+2026-06-21 12:46:26:4626 [31merror[39m: [31mGraphQL Error: Not authenticated[39m
+2026-06-21 12:46:26:4626 [31merror[39m: [31mGraphQL Error: Not authenticated[39m
+2026-06-21 12:46:31:4631 [31merror[39m: [31mGraphQL Error: Not authenticated[39m
+2026-06-21 12:46:31:4631 [31merror[39m: [31mGraphQL Error: Not authenticated[39m
+2026-06-21 12:46:31:4631 [31merror[39m: [31mGraphQL Error: Not authenticated[39m
+2026-06-21 12:46:31:4631 [31merror[39m: [31mGraphQL Error: Not authenticated[39m
